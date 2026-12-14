@@ -33,8 +33,8 @@ prefix under the current observation.
 
 ## Highlights
 
-- **54% longer average commitment** on pi-0.5 LIBERO, increasing the execution
-  length from 6.3 to 9.7 actions while improving average success.
+- **56% longer average commitment** on pi-0.5 LIBERO, increasing the execution
+  length from 6.3 to 9.8 actions while raising average success from 97.9% to 98.0%.
 - **+10.2 success gain** under the strongest observation corruption settings.
 - **84.6% real-world average success** across FlipMug, TapeBox, HangMug, and
   StackCube without task-specific horizon tuning.
